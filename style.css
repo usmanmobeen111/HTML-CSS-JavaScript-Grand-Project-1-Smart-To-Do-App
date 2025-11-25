@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #f7f7f7;
+  color: #222;
+  min-height: 100vh;
+  padding: 2rem;
+  
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2.3rem;
+  font-weight: 600;
+}
+
+.sub {
+  margin-top: .2rem;
+  opacity: .6;
+  font-size: .95rem;
+}
+
+.todo-container {
+  max-width: 650px;
+  margin: auto;
+  background: #ffffff;
+  padding: 1.6rem;
+  border-radius: 16px;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.input-box {
+  display: flex;
+  gap: .6rem;
+}
+
+.input-box input,
+.input-box select {
+  flex: 1;
+  padding: .9rem;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  color: #222;
+  border-radius: 10px;
+  font-size: .95rem;
+}
+
+.input-box input::placeholder {
+  color: #888;
+}
+
+.input-box button {
+  width: 55px;
+  border: none;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  transition: .2s;
+}
+
+.input-box button:hover {
+  background: #000;
+}
+
+#task-list {
+  list-style: none;
+  margin-top: 1.6rem;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  transition: .2s;
+  border: 1px solid #e6e6e6;
+}
+
+.priority-low { border-left: 6px solid #4CAF50; }
+.priority-medium { border-left: 6px solid #FFC107; }
+.priority-high { border-left: 6px solid #FF3B3B; }
+
+.actions i {
+  margin-left: 14px;
+  cursor: pointer;
+  color: #666;
+  transition: .2s;
+}
+
+.actions i:hover {
+  color: #000;
+}
+
+footer {
+  margin-top: 2rem;
+  text-align: center;
+  opacity: .7;
+  font-size: .85rem;
+}

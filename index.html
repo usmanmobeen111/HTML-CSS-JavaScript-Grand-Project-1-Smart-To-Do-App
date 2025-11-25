@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart To-Do App</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Smart To-Do App</h1>
+    <p class="sub">Clean • Minimal • Priority-Based</p>
+  </header>
+
+  <div class="todo-container">
+    <div class="input-box">
+      <input id="task-input" type="text" placeholder="Add a new task..." />
+
+      <select id="priority">
+        <option value="low">Low 🟢</option>
+        <option value="medium">Medium 🟡</option>
+        <option value="high">High 🔥</option>
+      </select>
+
+      <button id="add-btn"><i class="fa-solid fa-plus"></i></button>
+    </div>
+
+    <ul id="task-list"></ul>
+  </div>
+
+  <footer>Made with 🤍 by <strong>Usman Mobeen</strong></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
